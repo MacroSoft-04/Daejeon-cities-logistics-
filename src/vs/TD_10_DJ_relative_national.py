@@ -8,7 +8,7 @@
 * Grouping: the two flows are collapsed into one shared set of four groups.
   Ranking each side separately would put different commodities in the same
   colour and make the panels uncomparable.
-* Output: output/02_trade_diverging.jpg
+* Output: output/TD_10_DJ_section_ratio_per_nation.png
 ====================================================================
 """
 
