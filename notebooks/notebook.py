@@ -45,6 +45,7 @@ use_korean_font()
 
 def show_and_save(fig, filename: str) -> None:
     # save() closes the figure, so it has to be displayed first.
+    plt.show()
     save(fig, filename)
 
 
