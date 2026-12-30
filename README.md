@@ -339,7 +339,7 @@ SQL 단계는 MySQL 문법이며 SQL 클라이언트에서 직접 실행한다.
 ```bash
 python -m venv .venv
 pip install -e .
-pip install pandas numpy matplotlib xlrd playwright
+playwright install chromium
 ```
 
 수집 스크립트는 Playwright로 브라우저를 띄워 실행한다. K-stat은 조회·다운로드를 연속으로 반복하면 몇 시간 동안 접속을 차단하므로 지역 사이에 대기 시간을 둔다.
