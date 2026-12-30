@@ -11,6 +11,8 @@
 ## 핵심 결과
 
 > 별도 표기가 없으면 관세청 무역통계, 2016~2025년 10년 평균 기준. 1, 8, 9번은 K-stat 월별·연도별 자료.
+> 
+> 재현: 핵심 결과 1의 상관계수는 `python src/vs/KITA_monthly_4_yoy_vs_national.py`, 3~9의 수치는 `python src/Readme_values.py`로 다시 계산할 수 있다.
 
 ### 1. 대전은 비교 지역 중 전국 흐름을 가장 덜 따른다
 
@@ -27,7 +29,9 @@
 
 대전은 수출과 수입 모두 상관계수가 가장 낮다. 다만 광주와의 차이는 작으므로, "대전만 특별하다"기보다 "대전과 광주는 전국 흐름과 거리가 있는 편"으로 읽는 것이 정확하다. 
 
-![대전·비교 지역 전년 동월 대비 증감률과 전국과의 상관](output/KITA_monthly_4_yoy_vs_national.png)
+<p align="center">
+  <img src="output/KITA_monthly_4_yoy_vs_national.png" alt="대전·비교 지역 전년 동월 대비 증감률과 전국과의 상관" width="900">
+</p>
 
 ### 2. 대전은 2008년부터 전국과 다른 무역수지 흐름을 보인다
 
@@ -38,18 +42,24 @@
 
 전국이 적자였던 2008년과 2022년에 대전은 흑자였다(교역액 대비 무역수지 2008년 +4.1%, 2022년 +2.3%). 반대로 2023년에는 대전의 적자율(−3.1%)이 전국(−0.8%)보다 컸다. 대전의 무역수지는 전국 흐름과 따로 움직인다.
 
-![대전 수출입 구조](output/TD_2_Daejeon_trade_diverging.png)
+<p align="center">
+  <img src="output/TD_2_Daejeon_trade_diverging.png" alt="대전 수출입 구조" width="800">
+</p>
 
 ### 3. 대전의 품목 구성은 전국·충청권과 다르다
 
-![대전·전국·충남·충북 부별 수출입 비중](output/TD_11_section_share_compare.png)
+<p align="center">
+  <img src="output/TD_11_section_share_compare.png" alt="대전·전국·충남·충북 부별 수출입 비중" width="800">
+</p>
 
 - **기계 및 전기기기**는 대전 수출의 47.4%로 전국(42.0%)보다 높지만, 반도체 중심인 충남(68.9%)·충북(61.6%)보다는 낮다. 수입에서는 대전(35.7%)이 네 지역 중 가장 높다. 세부적으로는 전기기기보다 **기계류** 비중이 높다(TD_6).
 - **조제식품류**(수출·수입 각 8%)와 **광학·정밀·의료기기**(수입 9.7%)는 전국보다 훨씬 높다.
 - **광물성 생산품**(원유·석탄 등)은 전국 수입의 28.1%, 충남 수입의 65%지만 대전은 0.3%다. 항만·정유 시설이 없는 내륙 도시의 특징이다.
 - 대전의 **무기화학품** 수입은 2022년 1.2억 USD에서 2023년 5.0억, 2024년 5.4억 USD로 늘어 대전 전체 수입의 11~13%를 차지했다가, 2025년 2.5억 USD(6.1%)로 다시 줄었다. 2015년과 2020년에도 비슷한 일시적 증가가 있어, 꾸준한 증가보다는 특정 연도의 대량 수입으로 보인다.
 
-![지역별 기계·전기·화학 부문 품목 구성](output/TD_6_National_DJ_Chung_common_cat.png)
+<p align="center">
+  <img src="output/TD_6_National_DJ_Chung_common_cat.png" alt="지역별 기계·전기·화학 부문 품목 구성" width="700">
+</p>
 
 ### 4. 일부 품목은 대전 산업이 아니라 본사 소재지를 반영한다
 
@@ -64,7 +74,9 @@
 | 철도차량 | 0.0% | 0.1% | 1.2% | 11.1% |
 | 곡물 | 0.0% | 0.0% | 5.6% | 4.9% |
 
-![류별 지역 내 비중과 전국 대비 비중](output/TD_10_DJ_section_ratio_per_nation.png)
+<p align="center">
+  <img src="output/TD_10_DJ_section_ratio_per_nation.png" alt="류별 지역 내 비중과 전국 대비 비중" width="900">
+</p>
 
 지역별 수출 실적은 신고서에 제조 장소가 없으면 **본사 소재지**로 집계된다([헤럴드경제, 2026](https://www.heraldk.com/article/2026012717375012007)). 대전에는 전국 단위로 거래하는 기관·기업의 본사가 있다.
 
@@ -83,7 +95,9 @@
 
 대부분의 해에는 자동차가 수송기기 수출의 절반 이상을 차지하지만, 전국 대비 비중은 항공기(5.5%)가 자동차보다 높다. 항공기 수출은 연간 신고 13\~44건에 금액 변동이 커서, 소수의 고가 품목이 일부 연도에만 인도되는 패턴으로 보인다. HS 88류에는 항공기뿐 아니라 **인공위성**(8802.60)도 포함되므로, 4\~6단위 확인이 필요하다([남은 질문](#남은-질문)).
 
-![전국·대전 수송기기 비교](output/TD_7_National_DJ_transport.png)
+<p align="center">
+  <img src="output/TD_7_National_DJ_transport.png" alt="전국·대전 수송기기 비교" width="700">
+</p>
 
 ### 6. 수입은 소량·다빈도로 바뀌고 있다
 
@@ -101,7 +115,9 @@
 
 광학·정밀·의료기기는 대전 수입의 10.3%로 전국(4.1%)의 2.5배다. 대덕연구단지·KAIST 등 연구기관이 많은 도시 특성상 **측정·분석·시험기기** 수입일 가능성이 있다. 의료기기인지 연구장비인지는 HS 4단위(9018 의료기기 vs 9027·9030·9031 분석·측정기기)로 나눠 확인한다.
 
-![대전 조제식품류·광학 정밀 의료기기 세부 구성](output/TD_08_DJ_prep_food_medic_divice.png)
+<p align="center">
+  <img src="output/TD_08_DJ_prep_food_medic_divice.png" alt="대전 조제식품류·광학 정밀 의료기기 세부 구성" width="700">
+</p>
 
 ### 8. 대전 수출은 2020년 이후 가벼워지고 비싸졌다
 
@@ -117,7 +133,9 @@ K-stat 연도별 기준:
 - 수입단가는 대전이 꾸준히 전국의 약 2배다(2025년 2.3 vs 1.2 USD/kg). 원유·석탄 같은 무겁고 싼 원자재를 거의 수입하지 않기 때문이다(핵심 결과 3).
 - 물류 측면에서는 대전 화물이 부피·중량보다 **가치 대비 보안·취급**이 중요한 화물에 가깝다는 뜻이다.
 
-![대전·비교 지역 수출입 중량과 단가](output/KITA_yearly_2_Daejeon_target_region_trade_flow_volume_weight_unit.jpg)
+<p align="center">
+  <img src="output/KITA_yearly_2_Daejeon_target_region_trade_flow_volume_weight_unit.jpg" alt="대전·비교 지역 수출입 중량과 단가" width="550">
+</p>
 
 ### 9. 계절성: 연초·8월 수출이 낮고 연말이 높다
 
@@ -130,7 +148,9 @@ K-stat 연도별 기준:
 
 1~2월(설 연휴)과 8월(여름휴가)에 수출이 낮고, 3월과 10~12월에 높다. 수입은 2월과 9월에 낮고 12월에 가장 높다. 2월 하락의 상당 부분은 일수(28일) 차이에서 오며, 9월 하락은 추석 연휴의 영향으로 보이나 추석이 9~10월을 오가므로 연도별 확인이 필요하다.
 
-![대전 총교역 계절지수](output/KITA_monthly_3_Daejeon_total_trade_seasonal_index.png)
+<p align="center">
+  <img src="output/KITA_monthly_3_Daejeon_total_trade_seasonal_index.png" alt="대전 총교역 계절지수" width="650">
+</p>
 
 ## 이전 버전: 국내 화물 O/D 분석
 
@@ -160,6 +180,8 @@ NLIC 자료는 국내 화물 분석의 중심이었기 때문에, 단절 여부�
 시도 단위 **중량**을 공개하는 곳은 K-stat뿐이고, **HS 품목 구성**은 관세청 자료에만 있다. 두 자료를 함께 쓰는 이유이며, 두 자료의 합계가 일치하는지 교차 검증했다([검증](#검증) 참고).
 
 **분석 기간은 2000~2025년이다.** K-stat은 2026년 8월까지 받았지만 2026년은 모든 지역에서 부분 연도이므로 연간·계절 분석에서 제외한다.
+
+컬럼명과 데이터 값은 원자료(KOSIS·관세청)의 한글 표기를 그대로 쓴다. 원본과 대조할 때 매핑 단계가 늘어나는 것을 피하기 위함이다.
 
 ### 컬럼 정의
 
@@ -229,21 +251,21 @@ NLIC 자료는 국내 화물 분석의 중심이었기 때문에, 단절 여부�
 | 2 | `kita_regional_2025_clean.py` | `processed/kita_regional_2025.csv` |
 | 3 | `kita_select_comparison_regions.py` | `processed/codebook_comparison_regions.csv` |
 | 4 | `kita_get_regional_xml.py` | `raw/kita/kita_monthly_<지역>_<YYYYMMDD>.xls` |
-| 5 | `kita_regional_xml_merge.py` | `processed/kita_regional_{monthly,yearly}.csv` |
-| 6 | `kita_merged_clean.py` | `processed/kita_regional_{monthly,yearly}_cleaned.csv` |
-| 7 | `kita_cleaned_filter.py` | `processed/kita_regional_{monthly,yearly}_filtered.csv` |
-| 8 | `kita_filtered_add.py` | `processed/kita_regional_{monthly,yearly}_added.csv` |
+| 5 | `kita_regional_xml_merge.py` | `processed/kita_regional_{monthly,yearly}_1_merged.csv` |
+| 6 | `kita_merged_clean.py` | `processed/kita_regional_{monthly,yearly}_2_cleaned.csv` |
+| 7 | `kita_cleaned_filter.py` | `processed/kita_regional_{monthly,yearly}_3_filtered.csv` |
+| 8 | `kita_filtered_add.py` | `processed/kita_regional_{monthly,yearly}_4_added.csv` |
 
 ### 관세청
 
 | 순서 | 스크립트 | 출력 (`data/`) |
 |---|---|---|
 | 1 | `tradedata_import_export_volume_crawl.py` | `raw/trade_data/tradedata_<지역>_<연도>.csv` |
-| 2 | `tradedata_region_year_merge.py` | `processed/tradedata_2000_2025_merged.csv` |
-| 3 | `tradedata_merged_clean.py` | `processed/tradedata_2000_2025_cleaned.csv` |
+| 2 | `tradedata_region_year_merge.py` | `processed/tradedata_2000_2025_1_merged.csv` |
+| 3 | `tradedata_merged_clean.py` | `processed/tradedata_2000_2025_2_cleaned.csv` |
 | 4 | `sql/tradedata_check_hs_mapping.sql` | 조회 결과만. 두 쿼리 모두 0행이어야 함 |
-| 5 | `sql/tradedata_section.sql` | 조회 결과를 `processed/tradedata_2000_2025_sectioned.csv`로 저장 |
-| 6 | `tradedata_sectioned_add.py` | `processed/tradedata_2000_2025_added.csv` |
+| 5 | `sql/tradedata_section.sql` | 조회 결과를 `processed/tradedata_2000_2025_3_sectioned.csv`로 저장 |
+| 6 | `tradedata_sectioned_add.py` | `processed/tradedata_2000_2025_4_added.csv` |
 
 SQL 단계는 MySQL 문법이며 SQL 클라이언트에서 직접 실행한다.
 
@@ -326,18 +348,11 @@ SQL 단계는 MySQL 문법이며 SQL 클라이언트에서 직접 실행한다.
 - **산업 구조와의 대조:** KOSIS 사업체조사에서 전문·과학·기술 서비스업 비중이 전국보다 높은지 확인해, 무역 자료에서 보이는 연구기관 관련 패턴과 일치하는지 검토.
 - **계절지수의 월 일수 보정:** 2월 하락 상당 부분이 일수 차이(28일)에서 오므로, 일평균 기준으로 다시 계산해 확인.
 
-## 코드 규칙
-
-- 파일명·함수명·변수명·주석·docstring은 영문. 콘솔 출력 문자열도 영문으로 통일한다.
-- 컬럼명과 데이터 값은 원자료(KOSIS·관세청)의 한글 표기를 유지한다. 원본과 대조할 때 매핑 단계가 늘어나는 것을 피하기 위함이다.
-- 차트에 표시되는 텍스트(제목·축·범례·주석)는 한글.
-- 주석은 '무엇을'이 아니라 '왜'만 남긴다. 코드를 읽어서 알 수 있는 설명은 달지 않는다.
-- 축 범위·기준연도·상위 N 같은 값은 하드코딩하지 않고 데이터에서 계산하거나 파일 상단 상수로 분리한다.
-
 ## 실행 환경
 
 ```bash
 python -m venv .venv
+.venv\Scripts\activate        # macOS/Linux: source .venv/bin/activate
 pip install -e .
 playwright install chromium
 ```
@@ -359,6 +374,3 @@ src/
   vs/            차트 스크립트
   *.py           파이프라인 단계
 ```
-
-
-
